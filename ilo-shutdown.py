@@ -1,9 +1,9 @@
 import requests, urllib3
 urllib3.disable_warnings()
 
-IP = "192.168.1.79"
-USER = "Administrator"
-PASS = "X2ZWGHP7"
+IP = "ip"
+USER = "login"
+PASS = "pass"
 
 s = requests.Session()
 
